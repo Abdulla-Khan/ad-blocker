@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.adskip.android.app-mergeDebugResources-2:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/private/var/folders/z1/82l68vzj07q9blb9f6qd60jc0000gn/T/cursor-sandbox-cache/a3108c492df2258ad3f3eaab5538fadc/gradle/caches/8.14/transforms/0d66e0fa283cc4d32f8ec196c0ac9556/transformed/appcompat-1.7.0/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

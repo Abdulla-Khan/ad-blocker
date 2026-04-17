@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.adskip.android.app-mergeDebugResources-2:/values-v22/values-v22.xml",
+            "map": [
+                {
+                    "source": "/private/var/folders/z1/82l68vzj07q9blb9f6qd60jc0000gn/T/cursor-sandbox-cache/a3108c492df2258ad3f3eaab5538fadc/gradle/caches/8.14/transforms/0d66e0fa283cc4d32f8ec196c0ac9556/transformed/appcompat-1.7.0/res/values-v22/values-v22.xml",
+                    "from": {
+                        "startLines": "2,3,4,9",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,130,217,487",
+                        "endLines": "2,3,8,13",
+                        "endColumns": "74,86,12,12",
+                        "endOffsets": "125,212,482,764"
+                    }
+                }
+            ]
+        }
+    ]
+}

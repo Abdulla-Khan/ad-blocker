@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.adskip.android.app-mergeDebugResources-2:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "map": [
+                {
+                    "source": "/private/var/folders/z1/82l68vzj07q9blb9f6qd60jc0000gn/T/cursor-sandbox-cache/a3108c492df2258ad3f3eaab5538fadc/gradle/caches/8.14/transforms/f3ecebf4f709347b5b2b29de8a81c945/transformed/material-1.12.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,191",
+                        "endColumns": "135,140",
+                        "endOffsets": "186,327"
+                    }
+                }
+            ]
+        }
+    ]
+}

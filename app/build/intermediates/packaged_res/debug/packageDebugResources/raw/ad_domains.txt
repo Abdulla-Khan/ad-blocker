@@ -1,0 +1,22 @@
+# AdMob / Google Ads
+pagead2.googlesyndication.com
+tpc.googlesyndication.com
+googleadservices.com
+googleads.g.doubleclick.net
+adservice.google.com
+ads.google.com
+mobile-gtm.googleapis.com
+cm.g.doubleclick.net
+stats.g.doubleclick.net
+
+# AdMob SDK communication
+afs.googlesyndication.com
+imasdk.googleapis.com
+
+# Video ads
+video-ad.doubleclick.net
+pubads.g.doubleclick.net
+
+# Tracking / measurement
+adtago.s3.amazonaws.com
+app-measurement.com

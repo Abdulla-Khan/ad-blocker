@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+id enableVpnButton
+id placeholderBody
+id placeholderTitle
+id stopVpnButton
+layout activity_main
+raw ad_domains
+string accessibility_service_description
+string app_name
+string enable_vpn
+string placeholder_body
+string placeholder_title
+string stop_vpn
+string vpn_notification_body
+string vpn_notification_title
+string vpn_permission_denied
+string vpn_started
+string vpn_stopped
+string vpn_temporarily_disabled
+style Theme.AdSkip
+xml accessibility_service_config

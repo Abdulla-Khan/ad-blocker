@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string name="accessibility_service_description">Detects and dismisses interstitial ad windows.</string>
+    <string name="app_name">AdSkip</string>
+    <string name="enable_vpn">Enable VPN Filtering</string>
+    <string name="placeholder_body">Phase 1 complete. Accessibility, VPN, rules, and UI modules are wired as placeholders.</string>
+    <string name="placeholder_title">AdSkip Android scaffold is ready</string>
+    <string name="stop_vpn">Stop VPN</string>
+    <string name="vpn_notification_body">DNS filtering service is running</string>
+    <string name="vpn_notification_title">AdSkip Active</string>
+    <string name="vpn_permission_denied">VPN permission was not granted</string>
+    <string name="vpn_started">VPN filtering started</string>
+    <string name="vpn_stopped">VPN filtering stopped</string>
+    <string name="vpn_temporarily_disabled">DNS filtering is temporarily disabled for stability.</string>
+    <style name="Theme.AdSkip" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorSurface</item>
+    </style>
+</resources>
